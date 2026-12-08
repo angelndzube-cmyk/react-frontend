@@ -1,0 +1,16 @@
+{
+  "todos": [
+    {
+      "id": 1,
+      "text": "Finishing writing hooks chapter"
+    },
+    {
+      "id": 2,
+      "text": "Play with kids "
+    },
+    {
+      "text": "buy milk",
+      "id": 4
+    }
+  ]
+}
